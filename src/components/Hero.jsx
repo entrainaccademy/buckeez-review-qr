@@ -1,24 +1,24 @@
 export default function Hero() {
   return (
-    <header className="flex flex-col items-center text-center pt-5 pb-4 sm:pt-2 sm:pb-6 lg:pt-2 lg:pb-8">
+    <header className="flex flex-col items-center text-center pt-3 pb-2.5 sm:pt-2 sm:pb-5 lg:pt-2 lg:pb-6">
       <img
         src="/logo.png"
         alt="Buckeez"
-        className="h-16 sm:h-20 lg:h-24 w-auto select-none object-contain"
+        className="h-12 sm:h-20 lg:h-24 w-auto select-none object-contain"
         draggable={false}
       />
 
-      <h1 className="font-display mt-3 sm:mt-4 text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#111113]">
+      <h1 className="font-display mt-2 sm:mt-3.5 text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#111113]">
         Explore Us Online
       </h1>
 
-      <p className="mt-1 sm:mt-2 text-sm sm:text-base font-medium text-[#52525B]">
+      <p className="mt-0.5 sm:mt-1.5 text-xs sm:text-base font-medium text-[#52525B]">
         Stay connected with Buckeez.
       </p>
 
       <div
         aria-hidden="true"
-        className="mt-2.5 sm:mt-3 h-[2px] w-22 rounded-full bg-gradient-to-r from-[#3f3c3c] to-[#141416]"
+        className="mt-2 sm:mt-3 h-[2px] w-22 rounded-full bg-gradient-to-r from-[#C71620] to-[#141416]"
       />
     </header>
   );
