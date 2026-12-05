@@ -18,7 +18,7 @@ export default function Hero() {
 
       <div
         aria-hidden="true"
-        className="mt-2.5 sm:mt-3 h-[2px] w-22 rounded-full bg-gradient-to-r from-[#C71620] to-[#141416]"
+        className="mt-2.5 sm:mt-3 h-[2px] w-22 rounded-full bg-gradient-to-r from-[#3f3c3c] to-[#141416]"
       />
     </header>
   );

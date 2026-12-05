@@ -8,7 +8,7 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #EEF2F6;
+    background-color: #F6F7F9;
     color: #111113;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -17,7 +17,8 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: #EEF2F6;
+    min-height: 100dvh;
+    background-color: #F6F7F9;
     overflow-x: hidden;
   }
 
@@ -28,10 +29,8 @@
 }
 
 .studio-backdrop {
-  background-color: #EEF2F6;
+  background-color: #F6F7F9;
   background-image:
-    radial-gradient(ellipse 72% 44% at 50% 15%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0) 72%),
-    radial-gradient(circle 40rem at 88% 10%, rgba(199, 22, 32, 0.08) 0%, rgba(199, 22, 32, 0) 70%),
-    radial-gradient(circle 38rem at 12% 88%, rgba(51, 65, 85, 0.06) 0%, rgba(51, 65, 85, 0) 70%),
-    linear-gradient(180deg, #F9FAFC 0%, #EEF2F6 54%, #E2E8F0 100%);
+    radial-gradient(ellipse 72% 45% at 50% 15%, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0) 72%),
+    linear-gradient(180deg, #FFFFFF 0%, #F6F7F9 60%, #F1F3F6 100%);
 }
