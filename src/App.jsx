@@ -4,7 +4,7 @@ import { socialLinks } from './data/socialLinks';
 
 export default function App() {
   return (
-    <div className="studio-backdrop relative w-full overflow-x-hidden flex flex-col justify-between">
+    <div className="studio-backdrop relative w-full overflow-x-hidden flex flex-col">
       {/* 4px fixed top brand gradient bar */}
       <div
         aria-hidden="true"
@@ -146,13 +146,13 @@ export default function App() {
         className="pointer-events-none fixed inset-0 z-0 bg-[radial-gradient(ellipse_56%_36%_at_50%_18%,rgba(255,255,255,0.88)_0%,rgba(255,255,255,0)_100%)]"
       />
 
-      {/* Main single-screen content */}
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 pt-1 pb-1 sm:my-auto sm:px-6 sm:pt-3 sm:pb-4 lg:px-8">
+      {/* Main single-screen content (centered inside remaining height above pinned footer) */}
+      <main className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 py-2 sm:px-6 sm:py-4 lg:px-8">
         <Hero />
 
         <section
           aria-label="Explore Buckeez Online"
-          className="mt-0.5 sm:mt-2 flex flex-col items-center gap-2 sm:gap-4 min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:items-stretch min-[1025px]:gap-6"
+          className="mt-1 sm:mt-2 flex flex-col items-center gap-3 sm:gap-4 min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:items-stretch min-[1025px]:gap-6"
         >
           {socialLinks.map((item) => (
             <SocialCard key={item.id} {...item} />
@@ -160,10 +160,10 @@ export default function App() {
         </section>
       </main>
 
-      {/* Clean line-art food watermark designs in the footer (explicit CSS widths for iOS Safari) */}
+      {/* Clean line-art food watermark designs pinned at the bottom (explicit CSS widths for iOS Safari) */}
       <footer
         aria-hidden="true"
-        className="pointer-events-none relative z-10 mx-auto mt-auto flex w-full max-w-6xl shrink-0 items-end justify-between px-4 pt-1 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-2 sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:px-12 lg:pb-4"
+        className="pointer-events-none relative z-10 mx-auto flex w-full max-w-6xl shrink-0 items-end justify-between px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-3 sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:px-12 lg:pb-4"
       >
         {/* 1. Crispy Chicken Burger */}
         <svg
