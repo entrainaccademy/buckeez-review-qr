@@ -4,7 +4,7 @@ import { socialLinks } from './data/socialLinks';
 
 export default function App() {
   return (
-    <div className="studio-backdrop relative min-h-screen min-h-dvh w-full overflow-x-hidden flex flex-col justify-between">
+    <div className="studio-backdrop relative w-full overflow-x-hidden flex flex-col justify-between">
       {/* 4px fixed top brand gradient bar */}
       <div
         aria-hidden="true"
@@ -169,7 +169,7 @@ export default function App() {
         <svg
           width="180"
           height="144"
-          className="h-12 w-[60px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] -rotate-6"
+          className="h-16 w-[80px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.24] -rotate-6"
           viewBox="0 0 180 144"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -268,7 +268,7 @@ export default function App() {
           width="504"
           height="459"
           draggable={false}
-          className="h-14 w-[62px] sm:h-32 sm:w-[141px] lg:h-40 lg:w-[176px] shrink-0 select-none object-contain opacity-[0.22]"
+          className="h-18 w-[79px] sm:h-32 sm:w-[141px] lg:h-40 lg:w-[176px] shrink-0 select-none object-contain opacity-[0.24]"
         />
 
         {/* 4. Fried Chicken Bucket */}
@@ -300,7 +300,7 @@ export default function App() {
         <svg
           width="180"
           height="144"
-          className="h-12 w-[60px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] rotate-6"
+          className="h-16 w-[80px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.24] rotate-6"
           viewBox="0 0 180 144"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
