@@ -21,31 +21,31 @@ export default function SocialCard({
     >
       {/* Soft tinted pill-top header band with crisp icon ring */}
       <div
-        className={`flex items-center justify-between gap-2.5 sm:gap-3 rounded-xl sm:rounded-2xl px-3 py-2 sm:px-4.5 sm:py-4 transition-colors duration-300 ${headerBandClass}`}
+        className={`flex items-center justify-between gap-2.5 sm:gap-3 rounded-xl sm:rounded-2xl px-3 py-1.5 sm:px-4.5 sm:py-4 transition-colors duration-300 ${headerBandClass}`}
       >
         <div className="min-w-0">
-          <span className="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-[#64748B]">
+          <span className="hidden sm:block text-[11px] font-semibold uppercase tracking-wider text-[#64748B]">
             {kicker}
           </span>
-          <h2 className="font-display mt-0.5 text-sm sm:text-lg font-bold tracking-tight text-[#111113]">
+          <h2 className="font-display text-sm sm:mt-0.5 sm:text-lg font-bold tracking-tight text-[#111113]">
             {title}
           </h2>
         </div>
 
         <span
-          className={`flex h-9 w-9 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full shadow-xs transition-transform duration-300 ease-out group-hover:scale-105 ${iconRingClass}`}
+          className={`flex h-8 w-8 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full shadow-xs transition-transform duration-300 ease-out group-hover:scale-105 ${iconRingClass}`}
         >
           <Icon className="h-4 w-4 sm:h-5 sm:w-5 stroke-[2]" aria-hidden="true" />
         </span>
       </div>
 
       {/* Body + minimal borderless footer link */}
-      <div className="flex flex-1 flex-col px-3 pt-2 pb-2 sm:px-4.5 sm:pt-4 sm:pb-3.5">
-        <p className="flex-1 text-[11px] leading-snug sm:text-sm sm:leading-relaxed text-[#52525B]">
+      <div className="flex flex-1 flex-col px-3 pt-1.5 pb-1.5 sm:px-4.5 sm:pt-4 sm:pb-3.5">
+        <p className="flex-1 text-[11px] leading-tight sm:text-sm sm:leading-relaxed text-[#52525B]">
           {description}
         </p>
 
-        <div className="mt-2 sm:mt-4 flex items-center justify-between">
+        <div className="mt-1.5 sm:mt-4 flex items-center justify-between">
           <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1E3A5F] transition-colors duration-200 group-hover:text-[#0F2942]">
             <span>{buttonLabel}</span>
             <ArrowRight

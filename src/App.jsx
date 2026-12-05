@@ -147,12 +147,12 @@ export default function App() {
       />
 
       {/* Main single-screen content */}
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 pt-1 pb-2 sm:my-auto sm:px-6 sm:pt-3 sm:pb-4 lg:px-8">
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 pt-1 pb-1 sm:my-auto sm:px-6 sm:pt-3 sm:pb-4 lg:px-8">
         <Hero />
 
         <section
           aria-label="Explore Buckeez Online"
-          className="mt-0.5 sm:mt-2 flex flex-col items-center gap-2.5 sm:gap-4 min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:items-stretch min-[1025px]:gap-6"
+          className="mt-0.5 sm:mt-2 flex flex-col items-center gap-2 sm:gap-4 min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:items-stretch min-[1025px]:gap-6"
         >
           {socialLinks.map((item) => (
             <SocialCard key={item.id} {...item} />
@@ -169,7 +169,7 @@ export default function App() {
         <svg
           width="180"
           height="144"
-          className="h-14 w-[70px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] -rotate-6"
+          className="h-12 w-[60px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] -rotate-6"
           viewBox="0 0 180 144"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -268,7 +268,7 @@ export default function App() {
           width="504"
           height="459"
           draggable={false}
-          className="h-16 w-[70px] sm:h-32 sm:w-[141px] lg:h-40 lg:w-[176px] shrink-0 select-none object-contain opacity-[0.22]"
+          className="h-14 w-[62px] sm:h-32 sm:w-[141px] lg:h-40 lg:w-[176px] shrink-0 select-none object-contain opacity-[0.22]"
         />
 
         {/* 4. Fried Chicken Bucket */}
@@ -300,7 +300,7 @@ export default function App() {
         <svg
           width="180"
           height="144"
-          className="h-14 w-[70px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] rotate-6"
+          className="h-12 w-[60px] sm:h-28 sm:w-[140px] lg:h-36 lg:w-[180px] shrink-0 text-[#141416]/[0.22] rotate-6"
           viewBox="0 0 180 144"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
